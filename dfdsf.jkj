@@ -1,0 +1,218 @@
+[
+  {
+   
+    "category": "Burgers",
+    "badge": "Hot",
+    "title": "Classic Smash Burger",
+    "description": "Double smashed patty, cheddar, caramelized onions, pickles & special sauce.",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+    "price": 14.99,
+    "oldPrice": 18.99,
+    "rating": 128,
+    "badgeColor": "bg-amber-500"
+  },
+  {
+  
+    "category": "Burgers",
+    "badge": "Popular",
+    "title": "BBQ Bacon Burger",
+    "description": "Juicy beef patty topped with crispy bacon and smoky BBQ sauce.",
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349",
+    "price": 15.99,
+    "oldPrice": 19.99,
+    "rating": 165,
+    "badgeColor": "bg-red-500"
+  },
+  {
+   
+    "category": "Burgers",
+    "badge": "New",
+    "title": "Cheese Lover Burger",
+    "description": "Loaded with cheddar, mozzarella and signature cheese sauce.",
+    "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add",
+    "price": 13.99,
+    "oldPrice": 17.99,
+    "rating": 98,
+    "badgeColor": "bg-cyan-500"
+  },
+  {
+  
+    "category": "Pizza",
+    "badge": "New",
+    "title": "Margherita Royale",
+    "description": "Fresh mozzarella, basil and San Marzano tomato sauce.",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591",
+    "price": 19.99,
+    "oldPrice": 24.99,
+    "rating": 95,
+    "badgeColor": "bg-cyan-500"
+  },
+  {
+  
+    "category": "Pizza",
+    "badge": "Best Seller",
+    "title": "Pepperoni Feast",
+    "description": "Loaded with premium pepperoni and melted mozzarella.",
+    "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65",
+    "price": 21.99,
+    "oldPrice": 26.99,
+    "rating": 240,
+    "badgeColor": "bg-red-600"
+  },
+  {
+    
+    "category": "Pizza",
+    "badge": "Hot",
+    "title": "Chicken Supreme Pizza",
+    "description": "Grilled chicken, onions, capsicum and cheese blend.",
+     "image": "https://images.unsplash.com/photo-1511689660979-10d2b1aada49",
+    "price": 22.99,
+    "oldPrice": 28.99,
+    "rating": 178,
+    "badgeColor": "bg-amber-500"
+  },
+  {
+  
+    "category": "Chicken",
+    "badge": "Best Seller",
+    "title": "Nashville Hot Chicken",
+    "description": "Crispy fried chicken with spicy Nashville seasoning.",
+     "image": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58",
+    "price": 12.99,
+    "oldPrice": 16.99,
+    "rating": 210,
+    "badgeColor": "bg-red-600"
+  },
+  {
+
+    "category": "Chicken",
+    "badge": "Hot",
+    "title": "Crispy Fried Chicken",
+    "description": "Golden crispy fried chicken served with special dip.",
+    "image": "https://images.unsplash.com/photo-1562967916-eb82221dfb92",
+    "price": 11.99,
+    "oldPrice": 14.99,
+    "rating": 187,
+    "badgeColor": "bg-amber-500"
+  },
+  {
+  
+    "category": "Chicken",
+    "badge": "Popular",
+    "title": "Honey Garlic Wings",
+    "description": "Sweet and savory wings glazed with honey garlic sauce.",
+     "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2",
+    "price": 13.99,
+    "oldPrice": 17.99,
+    "rating": 142,
+    "badgeColor": "bg-orange-500"
+  },
+  {
+   
+    "category": "Wraps",
+    "badge": "Fresh",
+    "title": "Chicken Caesar Wrap",
+    "description": "Grilled chicken, lettuce and Caesar dressing.",
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f",
+    "price": 9.99,
+    "oldPrice": 12.99,
+    "rating": 86,
+    "badgeColor": "bg-green-500"
+  },
+  {
+    
+    "category": "Wraps",
+    "badge": "Popular",
+    "title": "Spicy Beef Wrap",
+    "description": "Tender beef strips with spicy mayo and veggies.",
+    "image": "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85",
+    "price": 10.99,
+    "oldPrice": 13.99,
+    "rating": 109,
+    "badgeColor": "bg-orange-500"
+  },
+  {
+
+    "category": "Wraps",
+    "badge": "New",
+    "title": "Veggie Delight Wrap",
+    "description": "Fresh vegetables and creamy herb dressing.",
+    "image": "https://images.unsplash.com/photo-1543332164-6e82f355badc",
+    "price": 8.99,
+    "oldPrice": 11.99,
+    "rating": 74,
+    "badgeColor": "bg-cyan-500"
+  },
+  {
+    
+    "category": "Desserts",
+    "badge": "Sweet",
+    "title": "Chocolate Donut",
+    "description": "Soft donut topped with chocolate glaze and sprinkles.",
+    "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307",
+    "price": 5.99,
+    "oldPrice": 7.99,
+    "rating": 145,
+    "badgeColor": "bg-pink-500"
+  },
+  {
+  
+    "category": "Desserts",
+    "badge": "Popular",
+    "title": "Red Velvet Cake",
+    "description": "Rich red velvet sponge with cream cheese frosting.",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587",
+    "price": 6.99,
+    "oldPrice": 9.99,
+    "rating": 132,
+    "badgeColor": "bg-red-500"
+  },
+  {
+   
+    "category": "Desserts",
+    "badge": "New",
+    "title": "Vanilla Ice Cream",
+    "description": "Creamy vanilla ice cream with chocolate drizzle.",
+    "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb",
+    "price": 4.99,
+    "oldPrice": 6.99,
+    "rating": 118,
+    "badgeColor": "bg-cyan-500"
+  },
+  {
+   
+    "category": "Pasta",
+    "badge": "Chef Choice",
+    "title": "Creamy Alfredo Pasta",
+    "description": "Classic Alfredo sauce with parmesan and herbs.",
+     "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9",
+    "price": 15.99,
+    "oldPrice": 19.99,
+    "rating": 167,
+    "badgeColor": "bg-violet-500"
+  },
+  {
+  
+    "category": "Pasta",
+    "badge": "Popular",
+    "title": "Spaghetti Bolognese",
+    "description": "Slow-cooked beef sauce tossed with spaghetti.",
+    "image": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb",
+    "price": 16.99,
+    "oldPrice": 20.99,
+    "rating": 190,
+    "badgeColor": "bg-orange-500"
+  },
+  {
+   
+    "category": "Pasta",
+    "badge": "New",
+    "title": "Chicken Pesto Pasta",
+    "description": "Grilled chicken with basil pesto and parmesan.",
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601",
+    "price": 17.99,
+    "oldPrice": 22.99,
+    "rating": 121,
+    "badgeColor": "bg-cyan-500"
+  }
+]
