@@ -26,12 +26,7 @@ const client = new MongoClient(uri, {
 
 const run = async () =>{
 try {
-    await client.connect();
-    await client.db("admin").command({ping: 1});
-    console.log("Pinged your deployment. You successfully connected to MongoDB!");
-
-
-     // Get the database and collection on which to run the operation
+    // Get the database and collection on which to run the operation
     const database = client.db("fastFood-website-data");
     const fastFoodCollection = database.collection("fastFood");
 
